@@ -1,4 +1,5 @@
 # ailit-cl: AI Literacy Scale Validation in Chile
+[![DOI](https://img.shields.io/badge/DOI-10.1007%2Fs44163--026--02838--0-blue)](https://doi.org/10.1007/s44163-026-02838-0)
 [![License: MIT](https://img.shields.io/badge/Code_License-MIT-yellow.svg)](https://github.com/ricardomonge/ailit-cl/blob/main/LICENSE)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-lightgrey.svg)](#data-policy)
 [![R Version](https://img.shields.io/badge/R-%3E%3D%204.3.0-276DC3.svg?logo=r&logoColor=white)](https://www.r-project.org/)
@@ -11,7 +12,7 @@
 
 ## Description
 
-This repository contains the analysis code (R Markdown) for the study *"Artificial intelligence literacy in Chilean university students: Scale validation, latent profiles of use, and the paradox of ethical awareness."*
+This repository contains the analysis code (R Markdown) for the study *"Validating an artificial intelligence literacy scale and contrasting declared and spontaneous ethics in Chilean university students"*, published in *Discover Artificial Intelligence* ([https://doi.org/10.1007/s44163-026-02838-0](https://doi.org/10.1007/s44163-026-02838-0)).
 
 The study adapts and validates the AILS of Han & Zhang (2025) for the Chilean Spanish-speaking context in a sample of 948 university students, using a **convergent mixed-methods design**:
 
@@ -85,17 +86,20 @@ The dataset (Likert responses, sociodemographic data, and open-ended free-text r
 
 ## Citation
 
+If you use this code or data, please cite the associated article:
+
+> Monge-Rogel, R., Pérez-Aguilera, S., & Sáez-Valdés, L. (2026). Validating an artificial intelligence literacy scale and contrasting declared and spontaneous ethics in Chilean university students. *Discover Artificial Intelligence*, *6*, 1939. https://doi.org/10.1007/s44163-026-02838-0
+
 ```bibtex
 @article{mongerogel2026ailit,
-  author  = {Monge-Rogel, Ricardo and Pérez-Aguilera, Sebastián and Sáez-Valdés, Loreto},
-  title   = {Artificial intelligence literacy in Chilean university students:
-             Scale validation, latent profiles of use, and the paradox of
-             ethical awareness},
-  journal = {[Journal]},
+  author  = {Monge-Rogel, Ricardo and P{\'e}rez-Aguilera, Sebasti{\'a}n and S{\'a}ez-Vald{\'e}s, Loreto},
+  title   = {Validating an artificial intelligence literacy scale and contrasting declared and spontaneous ethics in Chilean university students},
+  journal = {Discover Artificial Intelligence},
   year    = {2026},
-  doi     = {[DOI pending]}
+  volume  = {6},
+  pages   = {1939},
+  doi     = {10.1007/s44163-026-02838-0}
 }
-```
 
 ### Original instrument
 
