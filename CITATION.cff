@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this repository or code, please cite the associated article."
+title: "ailit-cl: AI Literacy Scale Validation in Chile"
+repository-code: "https://github.com/ricardomonge/ailit-cl"
+license: MIT
+authors:
+  - family-names: "Monge-Rogel"
+    given-names: "Ricardo"
+  - family-names: "Pérez-Aguilera"
+    given-names: "Sebastián"
+  - family-names: "Sáez-Valdés"
+    given-names: "Loreto"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Monge-Rogel"
+      given-names: "Ricardo"
+    - family-names: "Pérez-Aguilera"
+      given-names: "Sebastián"
+    - family-names: "Sáez-Valdés"
+      given-names: "Loreto"
+  title: "Validating an artificial intelligence literacy scale and contrasting declared and spontaneous ethics in Chilean university students"
+  journal: "Discover Artificial Intelligence"
+  volume: 6
+  start: 1939
+  year: 2026
+  doi: "10.1007/s44163-026-02838-0"
